@@ -1,5 +1,6 @@
 {
   "name": "liam",
+  "displayName": "LIAM — Large Intelligent Agentic Memory",
   "version": "0.1.0",
   "description": "LIAM (Large Intelligent Agentic Memory) — give Claude a persistent personal memory: save & recall notes, contacts, recipes, and food/receipt logs, by text or photo. Sign in with Google.",
   "author": {
