@@ -8,6 +8,8 @@
   },
   "homepage": "https://web.askbuddy.ai",
   "repository": "https://github.com/netsys-usa/liam-agent",
+  "icon": "icon.svg",
+  "privacyPolicyUrl": "https://liam.askbuddy.ai/privacy",
   "license": "MIT",
   "keywords": ["mcp", "memory", "second-brain", "notes", "contacts", "crm", "recipes", "food-log", "nutrition", "receipts", "expenses", "personal-assistant", "oauth"]
 }

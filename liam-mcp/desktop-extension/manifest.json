@@ -12,9 +12,9 @@
   },
   "homepage": "https://web.askbuddy.ai",
   "documentation": "https://github.com/netsys-usa/liam-agent",
-  "support": "https://web.askbuddy.ai/contact/",
+  "support": "https://liam.askbuddy.ai/support",
   "license": "MIT",
-  "privacy_policies": ["https://web.askbuddy.ai/brain/#/privacy-policy/sh"],
+  "privacy_policies": ["https://liam.askbuddy.ai/privacy"],
   "keywords": ["memory", "second-brain", "notes", "contacts", "recipes", "food-log", "receipts", "personal-assistant"],
   "server": {
     "type": "node",

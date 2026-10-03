@@ -91,16 +91,16 @@ OAuth 2.0 flow that Claude runs via `/mcp`. Never add a long-lived secret here.
   account. When you upload an image, only the **extracted text/values** are stored —
   not the raw image. Tools like `ForgetMemory`, and the XD Brain web app, let you
   view and delete your data.
-- **Policies:** see the [Privacy Policy](https://web.askbuddy.ai/brain/#/privacy-policy/sh)
-  and [Terms of Service](https://web.askbuddy.ai/brain/#/terms/sh).
+- **Policies:** see the [Privacy Policy](https://liam.askbuddy.ai/privacy)
+  and [Terms of Service](https://liam.askbuddy.ai/terms).
 
 ## Links
 
-- **Website:** https://web.askbuddy.ai
+- **Website:** https://liam.askbuddy.ai
 - **Manage your data (XD Brain):** https://web.askbuddy.ai/brain/#/login
-- **Support / contact:** https://web.askbuddy.ai/contact/
-- **Privacy Policy:** https://web.askbuddy.ai/brain/#/privacy-policy/sh
-- **Terms of Service:** https://web.askbuddy.ai/brain/#/terms/sh
+- **Support / contact:** https://liam.askbuddy.ai/support
+- **Privacy Policy:** https://liam.askbuddy.ai/privacy
+- **Terms of Service:** https://liam.askbuddy.ai/terms
 
 ## License
 
