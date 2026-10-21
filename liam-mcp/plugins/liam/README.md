@@ -34,8 +34,16 @@ The `liam` MCP server, exposing these tools to Claude:
 **Food & receipt logging**
 - `LogFood` — log a meal/food item
 - `GetDailyFoodSummary` — daily food summary
-- `LogReceipt` — log a purchase receipt
+- `LogReceipt` — log a purchase receipt; says what went up or down since you last bought each item
+- `GetReceipts` — past receipts with their line items
+- `GetItemPriceHistory` — one item's price over time, at every store
+- `UpdateReceiptItem` — correct a line item's name, quantity or amount
+- `GetSpendingSummary` — this week, month or year against budgets and last time
+- `GetBudget` / `SetBudget` — see or change budgets and when the budget month starts
+- `GetPantry` / `UpdatePantryItems` — what's at home; mark items used up or thrown out
+- `GetShoppingList` — what you've run out of, with last price and cheapest store
 - `GetDailyReceiptSummary` — daily spending summary
+- `ListBillHistory` — bills and subscriptions over time, with the change since last time
 
 **Account**
 - `WhoAmI` — show the signed-in account
