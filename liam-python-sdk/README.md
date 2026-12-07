@@ -1,6 +1,6 @@
 # LIAM Python SDK
 
-Official Python SDK for the **LIAM Memory Management API**.
+Official Python SDK for the **LIAM API**.
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -37,7 +37,7 @@ pip install -e .
 
 ### Step 1 — Create Your Account
 
-Sign up at **[https://web.askbuddy.ai/brain/#/login](https://web.askbuddy.ai/brain/#/login)**
+Sign up at **[https://www.askliam.ai/#/login](https://www.askliam.ai/#/login)**
 
 After registration, a default workspace will be created automatically for you.
 
@@ -225,14 +225,14 @@ See the [examples](./examples) directory for more detailed usage:
 
 ## Documentation
 
-Full API documentation: [https://web.askbuddy.ai/brain/#/developers](https://web.askbuddy.ai/brain/#/developers)
+Full API documentation: [https://www.askliam.ai/#/developers](https://www.askliam.ai/#/developers)
 
 ---
 
 ## Support
 
 - 📧 Email: support@netxd.com
-- 📖 Docs: [API Documentation](https://web.askbuddy.ai/brain/#/developers)
+- 📖 Docs: [API Documentation](https://www.askliam.ai/#/developers)
 - 🐛 Issues: [GitHub Issues](https://github.com/netsys-usa/liam-agent/issues)
 
 ---

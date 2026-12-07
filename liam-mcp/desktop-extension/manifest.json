@@ -1,27 +1,27 @@
 {
   "manifest_version": "0.2",
   "name": "liam",
-  "display_name": "LIAM — Large Intelligent Agentic Memory",
-  "version": "0.1.0",
+  "display_name": "LIAM — Longitudinal Intelligent Agentic Memory",
+  "version": "0.1.1",
   "description": "Give Claude a persistent personal memory: notes, contacts, recipes, and food/receipt logs, by text or photo. Sign in with Google.",
   "long_description": "LIAM turns Claude into your personal second brain. It gives Claude a persistent, private memory tied to your account, plus contacts, recipes/routines, and food & receipt logging — by text or by uploading a photo (a restaurant receipt logs as both an expense and a meal). This extension connects Claude Desktop to the hosted LIAM MCP server; sign in with Google on first use. Only extracted text/values are stored, never raw images.",
   "author": {
     "name": "NetXD",
     "email": "support@netxd.com",
-    "url": "https://web.askbuddy.ai"
+    "url": "https://www.askliam.ai"
   },
-  "homepage": "https://web.askbuddy.ai",
+  "homepage": "https://www.askliam.ai",
   "documentation": "https://github.com/netsys-usa/liam-agent",
-  "support": "https://liam.askbuddy.ai/support",
+  "support": "https://www.askliam.ai/support",
   "license": "MIT",
-  "privacy_policies": ["https://liam.askbuddy.ai/privacy"],
+  "privacy_policies": ["https://www.askliam.ai/privacy"],
   "keywords": ["memory", "second-brain", "notes", "contacts", "recipes", "food-log", "receipts", "personal-assistant"],
   "server": {
     "type": "node",
     "entry_point": "node_modules/mcp-remote/dist/proxy.js",
     "mcp_config": {
       "command": "node",
-      "args": ["${__dirname}/node_modules/mcp-remote/dist/proxy.js", "https://web.askbuddy.ai/memory/mcp"]
+      "args": ["${__dirname}/node_modules/mcp-remote/dist/proxy.js", "https://mcp.askliam.ai/mcp"]
     }
   },
   "tools": [

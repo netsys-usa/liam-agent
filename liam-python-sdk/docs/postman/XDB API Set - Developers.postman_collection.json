@@ -2,7 +2,7 @@
 	"info": {
 		"_postman_id": "858009dc-6ae2-4f3c-82cf-69390a816b40",
 		"name": "XDB API Set - Developers",
-		"description": "The XDB Memory Management API Suite provides a robust set of endpoints for efficiently managing and monitoring memory resources in your application or system. Designed for developers and system administrators, these APIs enable precise control over memory allocation, utilization tracking, and cleanup processes, ensuring optimal performance and stability.",
+		"description": "The LIAM API Suite provides a robust set of endpoints for efficiently managing and monitoring memory resources in your application or system. Designed for developers and system administrators, these APIs enable precise control over memory allocation, utilization tracking, and cleanup processes, ensuring optimal performance and stability.",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
 		"_exporter_id": "34398137",
 		"_collection_link": "https://context-engine-api-850373.postman.co/workspace/Team-Workspace~5e77a115-4e64-450c-8627-641f954633bd/collection/34398137-858009dc-6ae2-4f3c-82cf-69390a816b40?action=share&source=collection_link&creator=34398137"
