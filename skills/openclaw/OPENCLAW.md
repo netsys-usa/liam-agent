@@ -46,17 +46,17 @@ npm install -g mcporter
 Authentication opens a browser, so it must run on your Mac regardless of scenario.
 
 ```bash
-npx mcporter auth https://web.askbuddy.ai/memory/mcp
+npx mcporter auth https://mcp.askliam.ai/mcp
 ```
 
-- A browser tab opens → log in with your XD Memory account
+- A browser tab opens → log in with your LIAM account
 - Once you see confirmation in the browser → press `Ctrl+C` in the terminal
 - Credentials are saved to `~/.mcporter/credentials.json` on your Mac
 
 **Verify:**
 
 ```bash
-mcporter call 'https://web.askbuddy.ai/memory/mcp.ListMemory(query: "", tokens: [])'
+mcporter call 'https://mcp.askliam.ai/mcp.ListMemory(query: "", tokens: [])'
 ```
 
 Should return a JSON response (empty list is fine).
@@ -81,7 +81,7 @@ scp ~/.mcporter/credentials.json user@your-vm-ip:~/.mcporter/credentials.json
 Then on the VM, verify mcporter can reach the server:
 
 ```bash
-mcporter call 'https://web.askbuddy.ai/memory/mcp.ListMemory(query: "", tokens: [])'
+mcporter call 'https://mcp.askliam.ai/mcp.ListMemory(query: "", tokens: [])'
 ```
 
 ---

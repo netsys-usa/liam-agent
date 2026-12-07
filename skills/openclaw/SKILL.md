@@ -1,6 +1,6 @@
 ---
 name: xd-memory
-description: Store, search, tag, and manage persistent memories using XD Memory MCP (web.askbuddy.ai).
+description: Store, search, tag, and manage persistent memories using LIAM MCP (mcp.askliam.ai).
 always: true
 metadata:
   {
@@ -11,7 +11,7 @@ metadata:
   }
 ---
 
-# XD Memory
+# LIAM
 
 ## When to use this skill
 
@@ -21,9 +21,9 @@ Always use this skill for ANY memory-related request:
 - "forget", "delete memory", "remove"
 - "what did I say about...", "do you remember..."
 
-Never read or write MEMORY.md for user memory requests. Always use mcporter + XD Memory MCP.
+Never read or write MEMORY.md for user memory requests. Always use mcporter + LIAM MCP.
 
-Persistent memory via XD Memory MCP at `https://web.askbuddy.ai/memory/mcp`.
+Persistent memory via LIAM MCP at `https://mcp.askliam.ai/mcp`.
 
 ## Orchestration rules (follow these)
 
@@ -35,7 +35,7 @@ Persistent memory via XD Memory MCP at `https://web.askbuddy.ai/memory/mcp`.
 ## ListMemory — search or list all
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.ListMemory(query: "", tokens: [])'
+mcporter call 'https://mcp.askliam.ai/mcp.ListMemory(query: "", tokens: [])'
 ```
 
 - `query`: search string; use `""` to return all memories
@@ -44,7 +44,7 @@ mcporter call 'https://web.askbuddy.ai/memory/mcp.ListMemory(query: "", tokens: 
 ## CreateMemory — store a memory
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.CreateMemory(content: "text to remember", tag: "WORK")'
+mcporter call 'https://mcp.askliam.ai/mcp.CreateMemory(content: "text to remember", tag: "WORK")'
 ```
 
 - `content`: text to store (required)
@@ -53,7 +53,7 @@ mcporter call 'https://web.askbuddy.ai/memory/mcp.CreateMemory(content: "text to
 ## ForgetMemory — delete a memory
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.ForgetMemory(transactionNumber: "txn-id")'
+mcporter call 'https://mcp.askliam.ai/mcp.ForgetMemory(transactionNumber: "txn-id")'
 ```
 
 - `transactionNumber`: from a prior `ListMemory` result (required)
@@ -61,7 +61,7 @@ mcporter call 'https://web.askbuddy.ai/memory/mcp.ForgetMemory(transactionNumber
 ## ListTags — browse all tags
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.ListTags()'
+mcporter call 'https://mcp.askliam.ai/mcp.ListTags()'
 ```
 
 Returns all tags used to categorize stored memories.
@@ -69,7 +69,7 @@ Returns all tags used to categorize stored memories.
 ## GetMemoryByTag — filter by tag
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.GetMemoryByTag(tokens: ["WORK"])'
+mcporter call 'https://mcp.askliam.ai/mcp.GetMemoryByTag(tokens: ["WORK"])'
 ```
 
 - `tokens`: array of tag names to filter by (required)
@@ -77,7 +77,7 @@ mcporter call 'https://web.askbuddy.ai/memory/mcp.GetMemoryByTag(tokens: ["WORK"
 ## GetHelpDocumentation — setup and usage guide
 
 ```
-mcporter call 'https://web.askbuddy.ai/memory/mcp.GetHelpDocumentation(query: "tools")'
+mcporter call 'https://mcp.askliam.ai/mcp.GetHelpDocumentation(query: "tools")'
 ```
 
 - `query` (optional): topic keyword — `"mcp setup"`, `"login"`, `"view memories"`, `"chrome"`, `"tools"`, or `""` for full overview
@@ -85,6 +85,6 @@ mcporter call 'https://web.askbuddy.ai/memory/mcp.GetHelpDocumentation(query: "t
 
 ## Notes
 
-- Web UI: https://web.askbuddy.ai/brain/#/login (view/manage memories, tags, subscription)
-- MCP URL: `https://web.askbuddy.ai/memory/mcp`
+- Web UI: https://www.askliam.ai/#/login (view/manage memories, tags, subscription)
+- MCP URL: `https://mcp.askliam.ai/mcp`
 - Add `--output json` for machine-readable results

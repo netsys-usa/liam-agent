@@ -1,7 +1,7 @@
 """
 LIAM Python SDK
 
-Official Python client for the LIAM Memory Management API.
+Official Python client for the LIAM API.
 
 Basic Usage:
     from liam_client import LIAMClient
@@ -33,7 +33,7 @@ Environment Variables:
     client = LIAMClient.from_env()
 """
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "NetXD"
 __email__ = "support@netxd.com"
 

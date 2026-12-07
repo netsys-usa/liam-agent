@@ -2,7 +2,7 @@
 LIAM API Client - Asynchronous Version
 
 This module provides the LIAMClientAsync class for high-performance
-asynchronous interactions with the LIAM Memory Management API.
+asynchronous interactions with the LIAM API.
 
 Requires: pip install aiohttp
 """
@@ -23,7 +23,7 @@ from .client import LIAMClientError, LIAMAuthenticationError, LIAMAPIError
 
 class LIAMClientAsync:
     """
-    Asynchronous client for the LIAM Memory Management API.
+    Asynchronous client for the LIAM API.
     
     Best used as an async context manager for connection pooling:
     
