@@ -1,16 +1,16 @@
 {
   "name": "liam",
-  "displayName": "LIAM — Large Intelligent Agentic Memory",
-  "version": "0.1.0",
-  "description": "LIAM (Large Intelligent Agentic Memory) — give Claude a persistent personal memory: save & recall notes, contacts, recipes, and food/receipt logs, by text or photo. Sign in with Google.",
+  "displayName": "LIAM — Longitudinal Intelligent Agentic Memory",
+  "version": "0.1.1",
+  "description": "LIAM (Longitudinal Intelligent Agentic Memory) — give Claude a persistent personal memory: save & recall notes, contacts, recipes, and food/receipt logs, by text or photo. Sign in with Google.",
   "author": {
     "name": "NetXD",
     "url": "https://netxd.com"
   },
-  "homepage": "https://web.askbuddy.ai",
+  "homepage": "https://www.askliam.ai",
   "repository": "https://github.com/netsys-usa/liam-agent",
   "icon": "icon.svg",
-  "privacyPolicyUrl": "https://liam.askbuddy.ai/privacy",
+  "privacyPolicyUrl": "https://www.askliam.ai/privacy",
   "license": "MIT",
   "keywords": ["mcp", "memory", "second-brain", "notes", "contacts", "crm", "recipes", "food-log", "nutrition", "receipts", "expenses", "personal-assistant", "oauth"]
 }

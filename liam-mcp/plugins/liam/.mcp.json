@@ -2,7 +2,7 @@
   "mcpServers": {
     "liam": {
       "type": "http",
-      "url": "https://web.askbuddy.ai/memory/mcp"
+      "url": "https://mcp.askliam.ai/mcp"
     }
   }
 }

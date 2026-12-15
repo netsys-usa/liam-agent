@@ -2,7 +2,7 @@
 LIAM API Client - Synchronous Version
 
 This module provides the main LIAMClient class for interacting with
-the LIAM Memory Management API.
+the LIAM API.
 """
 
 import os
@@ -37,7 +37,7 @@ class LIAMAPIError(LIAMClientError):
 
 class LIAMClient:
     """
-    Synchronous client for the LIAM Memory Management API.
+    Synchronous client for the LIAM API.
     
     Args:
         api_key: Your API key from connector registration
@@ -54,7 +54,7 @@ class LIAMClient:
         {'status': 'Success', 'message': 'OK'}
     """
     
-    DEFAULT_BASE_URL = "https://web.askbuddy.ai/devspacexdb/api"
+    DEFAULT_BASE_URL = "https://www.askliam.ai/devspacexdb/api"
     
     def __init__(
         self,

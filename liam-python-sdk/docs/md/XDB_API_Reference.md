@@ -1,6 +1,6 @@
 # XDB API Reference — AI Agent Guide
 
-> **Base URL:** `https://web.askbuddy.ai/devspacexdb`  
+> **Base URL:** `https://www.askliam.ai/devspacexdb`  
 > **Auth:** All endpoints require an `apiKey` or `userKey` in the request body (no Authorization header needed unless noted).  
 > **Content-Type:** `application/json` for all requests.
 

@@ -1,7 +1,7 @@
 # LIAM — Claude Desktop Extension (.mcpb)
 
 A one-double-click installer for **Claude Desktop** that connects to the hosted
-LIAM MCP server (`https://web.askbuddy.ai/memory/mcp`) with Google OAuth.
+LIAM MCP server (`https://mcp.askliam.ai/mcp`) with Google OAuth.
 
 ## How it works
 
@@ -27,7 +27,7 @@ No `npx`, no network fetch of dependencies — everything is in the bundle.
 
 ## Distribute
 
-Host `liam.mcpb` at a stable URL (e.g. `https://web.askbuddy.ai/liam.mcpb` or a
+Host `liam.mcpb` at a stable URL (e.g. `https://www.askliam.ai/liam.mcpb` or a
 GitHub Release asset) and link to it from your site/onboarding. Users download
 and double-click.
 

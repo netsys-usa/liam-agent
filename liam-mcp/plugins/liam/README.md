@@ -1,4 +1,4 @@
-# LIAM — Large Intelligent Agentic Memory
+# LIAM — Longitudinal Intelligent Agentic Memory
 
 > Give Claude a persistent personal memory: save & recall notes, contacts, recipes, and food/receipt logs — by text **or by uploading a photo**. By [NetXD](https://netxd.com).
 
@@ -69,7 +69,7 @@ The server endpoint is defined in [`.mcp.json`](./.mcp.json):
   "mcpServers": {
     "liam": {
       "type": "http",
-      "url": "https://web.askbuddy.ai/memory/mcp"
+      "url": "https://mcp.askliam.ai/mcp"
     }
   }
 }
@@ -87,20 +87,20 @@ OAuth 2.0 flow that Claude runs via `/mcp`. Never add a long-lived secret here.
 - **Scopes requested:** `openid` and `https://www.googleapis.com/auth/userinfo.email`
   (identity + email only — no access to Gmail, Drive, or other Google data).
 - **Data handled:** the notes, contacts, recipes, and food/receipt entries you
-  create are sent to and stored on the LIAM server (`web.askbuddy.ai`) under your
+  create are sent to and stored on the LIAM server (`mcp.askliam.ai`) under your
   account. When you upload an image, only the **extracted text/values** are stored —
-  not the raw image. Tools like `ForgetMemory`, and the XD Brain web app, let you
+  not the raw image. Tools like `ForgetMemory`, and the LIAM web app, let you
   view and delete your data.
-- **Policies:** see the [Privacy Policy](https://liam.askbuddy.ai/privacy)
-  and [Terms of Service](https://liam.askbuddy.ai/terms).
+- **Policies:** see the [Privacy Policy](https://www.askliam.ai/privacy)
+  and [Terms of Service](https://www.askliam.ai/terms).
 
 ## Links
 
-- **Website:** https://liam.askbuddy.ai
-- **Manage your data (XD Brain):** https://web.askbuddy.ai/brain/#/login
-- **Support / contact:** https://liam.askbuddy.ai/support
-- **Privacy Policy:** https://liam.askbuddy.ai/privacy
-- **Terms of Service:** https://liam.askbuddy.ai/terms
+- **Website:** https://www.askliam.ai
+- **Manage your data (LIAM web app):** https://www.askliam.ai/#/login
+- **Support / contact:** https://www.askliam.ai/support
+- **Privacy Policy:** https://www.askliam.ai/privacy
+- **Terms of Service:** https://www.askliam.ai/terms
 
 ## License
 
